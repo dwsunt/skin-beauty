@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "image": "/images/cosrx1.jpg",
+        "Productname": "COSRX Salicylic Acid",
+        "price": "Rp.116.250,00",
+        "tag": "New"
+    },
+    {
+        "id": 2,
+        "image": "/images/1004p.jpg",
+        "Productname": "Paket Centella Basic",
+        "price": "Rp.593.300,00",
+        "tag": ""
+    },
+    {
+        "id": 3,
+        "image": "/images/anua.jpg",
+        "Productname": "Anua Paket",
+        "price": "Rp.698.000,00",
+        "tag": ""
+    },
+    {
+        "id": 4,
+        "image": "/images/1025p.jpg",
+        "Productname": "1025 paket",
+        "price": "Rp.658.000,00",
+        "tag": "New"
+    },
+    {
+        "id": 5,
+        "image": "/images/wardah1.jpg",
+        "Productname": "Calming sunscreen",
+        "price": "Rp.33.000,00",
+        "tag": ""
+    },
+    {
+        "id": 6,
+        "image": "/images/skintificp.jpg",
+        "Productname": "Skintific Paket",
+        "price": "Rp.392.000,00",
+        "tag": ""
+    },
+    {
+        "id": 7,
+        "image": "/images/g2g1.jpg",
+        "Productname": "Serum Brightening",
+        "price": "Rp.36.650,00",
+        "tag": ""
+    },
+    {
+        "id": 8,
+        "image": "/images/10253.jpg",
+        "Productname": "Cleanser",
+        "price": "Rp.159.200,00",
+        "tag": ""
+    },
+    {
+        "id": 9,
+        "image": "/images/skintific2.jpg",
+        "Productname": "Skintific 5X Ceramide Toner",
+        "price": "Rp.103.700,00",
+        "tag": ""
+    },
+    {
+        "id": 10,
+        "image": "/images/anua3.jpg",
+        "Productname": "Deep Clensear",
+        "price": "Rp.173.880,00",
+        "tag": "New"
+    },
+    {
+        "id": 11,
+        "image": "/images/10252.jpg",
+        "Productname": "Cleansing Oil",
+        "price": "Rp.224.100,00",
+        "tag": ""
+    },
+    {
+        "id": 12,
+        "image": "/images/anua2.jpg",
+        "Productname": "Niacinamide Serum",
+        "price": "Rp.173.880,00",
+        "tag": "New"
+    },
+    {
+        "id": 13,
+        "image": "/images/cosrx2.jpg",
+        "Productname": "Moisturizing Lotion",
+        "price": "Rp.179.940,00",
+        "tag": ""
+    },
+    {
+        "id": 14,
+        "image": "/images/g2g2.jpg",
+        "Productname": "Exfoliasi Serum",
+        "price": "Rp.44.170,00",
+        "tag": ""
+    },
+    {
+        "id": 15,
+        "image": "/images/skin10041.jpg",
+        "Productname": "Hyaluronic Serum",
+        "price": "Rp.95.000,00",
+        "tag": ""
+    },
+    {
+        "id": 16,
+        "image": "/images/skintific1.jpg",
+        "Productname": "Skintific 5X Ceramide Moisturizer",
+        "price": "Rp.109.641,00",
+        "tag": ""
+    },
+    {
+        "id": 17,
+        "image": "/images/wardah3.jpg",
+        "Productname": "Wardah Micellar Water",
+        "price": "Rp.39.750,00",
+        "tag": ""
+    },
+    {
+        "id": 18,
+        "image": "/images/10254.jpg",
+        "Productname": "Skintific 5X Ceramide Toner",
+        "price": "Rp.103.700,00",
+        "tag": ""
+    },
+    {
+        "id": 19,
+        "image": "/images/10255.jpg",
+        "Productname": "Cream",
+        "price": "Rp.289.000,00",
+        "tag": ""
+    },
+    {
+        "id": 20,
+        "image": "/images/anua4.jpg",
+        "Productname": "Shooting Toner",
+        "price": "Rp.100.280,00",
+        "tag": ""
+    },
+    {
+        "id": 21,
+        "image": "/images/anua5.jpg",
+        "Productname": "Anua Cleansing Oil",
+        "price": "Rp.118.680,00",
+        "tag": ""
+    },
+    {
+        "id": 22,
+        "image": "/images/anua6.jpg",
+        "Productname": "Anua Cream",
+        "price": "Rp.287.100,00",
+        "tag": ""
+    },
+    {
+        "id": 23,
+        "image": "/images/cosrx3.jpg",
+        "Productname": "Snail mucin",
+        "price": "Rp.173.400,00",
+        "tag": ""
+    },
+    {
+        "id": 24,
+        "image": "/images/cosrx4.jpg",
+        "Productname": "AHA/BHA Toner",
+        "price": "Rp.120.000,00",
+        "tag": ""
+    },
+    {
+        "id": 25,
+        "image": "/images/g2g3.jpg",
+        "Productname": "Micellar Water Glad Two Glow",
+        "price": "Rp.44.170,00",
+        "tag": ""
+    },
+    {
+        "id": 26,
+        "image": "/images/g2g4.jpg",
+        "Productname": "G2G Mugwort Clay Stick Mask",
+        "price": "Rp.44.170,00",
+        "tag": ""
+    },
+    {
+        "id": 27,
+        "image": "/images/skin10042.jpg",
+        "Productname": "Toner Brightening",
+        "price": "Rp.96.600,00",
+        "tag": ""
+    },
+    {
+        "id": 30,
+        "image": "/images/skin10043.jpg",
+        "Productname": "Capsule Cream",
+        "price": "Rp.119.600,00",
+        "tag": ""
+    },
+    {
+        "id": 31,
+        "image": "/images/skintific3.jpg",
+        "Productname": "Skintific Mugwort Clay Stick Mask",
+        "price": "Rp.75.671,00",
+        "tag": ""
+    },
+    {
+        "id": 32,
+        "image": "/images/wardah4.jpg",
+        "Productname": "Wardah lightening serum ampoule",
+        "price": "Rp.84.550,00",
+        "tag": ""
+    }
+]
